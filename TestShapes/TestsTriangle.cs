@@ -34,14 +34,14 @@ namespace TestShapes
         public void Triangle_Area()
         {
             Triangle triangle = new Triangle(3, 4,5);
-            Assert.Equal(7, triangle.Area(), 0.01);
+            Assert.Equal(6, triangle.Area(), 0.01);
         }
 
         [Fact]
         public void Triangle_Perimeter()
         {
             Triangle triangle = new Triangle(3,4,5);
-            Assert.Equal(13, triangle.Perimeter());
+            Assert.Equal(12, triangle.Perimeter());
         }
     }
 }

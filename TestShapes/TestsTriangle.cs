@@ -29,5 +29,19 @@ namespace TestShapes
         {
             Assert.Throws<ArgumentException>(() => new Triangle(a, b, c));
         }
+
+        [Fact]
+        public void Triangle_Area()
+        {
+            Triangle triangle = new Triangle(3, 4,5);
+            Assert.Equal(7, triangle.Area(), 0.01);
+        }
+
+        [Fact]
+        public void Triangle_Perimeter()
+        {
+            Triangle triangle = new Triangle(3,4,5);
+            Assert.Equal(13, triangle.Perimeter());
+        }
     }
 }

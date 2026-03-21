@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TestShapes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be62c2a67cabe271643857910d7a377616363b17")]
 [assembly: System.Reflection.AssemblyProductAttribute("TestShapes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TestShapes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -21,3 +21,4 @@ C:\Users\st310-02\Desktop\ok-ok4-main\GeometryShape\obj\Debug\net8.0\GeometrySha
 C:\Users\st310-02\Desktop\ok-ok4-main\GeometryShape\obj\Debug\net8.0\refint\GeometryShape.dll
 C:\Users\st310-02\Desktop\ok-ok4-main\GeometryShape\obj\Debug\net8.0\GeometryShape.pdb
 C:\Users\st310-02\Desktop\ok-ok4-main\GeometryShape\obj\Debug\net8.0\ref\GeometryShape.dll
+C:\Users\st310-02\Desktop\ok-ok4-main\GeometryShape\obj\Debug\net8.0\GeometryShape.sourcelink.json

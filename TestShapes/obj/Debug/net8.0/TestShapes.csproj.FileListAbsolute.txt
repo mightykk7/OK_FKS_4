@@ -203,3 +203,4 @@ C:\Users\st310-02\Desktop\ok-ok4-main\TestShapes\obj\Debug\net8.0\refint\TestSha
 C:\Users\st310-02\Desktop\ok-ok4-main\TestShapes\obj\Debug\net8.0\TestShapes.pdb
 C:\Users\st310-02\Desktop\ok-ok4-main\TestShapes\obj\Debug\net8.0\TestShapes.genruntimeconfig.cache
 C:\Users\st310-02\Desktop\ok-ok4-main\TestShapes\obj\Debug\net8.0\ref\TestShapes.dll
+C:\Users\st310-02\Desktop\ok-ok4-main\TestShapes\obj\Debug\net8.0\TestShapes.sourcelink.json
